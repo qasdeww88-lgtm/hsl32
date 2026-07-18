@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#082f2d">
+  <title>Trend Restaurant & Cafe | مطعم ومقهى ترند</title>
+  
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101815;--forest:#082f2d;--teal:#0f4f4a;--gold:#dcae49;--gold2:#f4d98c;--cream:#f7f1e5;--muted:#b7c2bd;--card:#142522;--line:rgba(220,174,73,.2);--shadow:0 16px 40px rgba(0,0,0,.22)}
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+    body{margin:0;background:var(--forest);color:#fff;font-family:"Cairo",system-ui,-apple-system,sans-serif;min-height:100vh}
+    button,input{font:inherit}.shell{max-width:760px;margin:auto;min-height:100vh;background:linear-gradient(180deg,#0b3531 0,#0d2724 36%,#071b19 100%);box-shadow:0 0 80px rgba(0,0,0,.35)}
+    .hero{position:relative;overflow:hidden;padding:34px 22px 28px;min-height:310px;background:radial-gradient(circle at 8% 12%,rgba(220,174,73,.18),transparent 38%),linear-gradient(145deg,#071c1a,#0d4842)}
+    .hero:before{content:"";position:absolute;inset:-60px -80px auto auto;width:260px;height:260px;border:1px solid rgba(244,217,140,.17);border-radius:50%;box-shadow:0 0 0 28px rgba(244,217,140,.035),0 0 0 58px rgba(244,217,140,.025)}
+    .topbar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between}
+    .lang{display:flex;padding:4px;background:rgba(0,0,0,.23);border:1px solid rgba(255,255,255,.08);border-radius:14px}
+    .lang button{border:0;background:transparent;color:#c4ceca;padding:7px 12px;border-radius:10px;font-weight:700;cursor:pointer;-webkit-appearance:none}
+    .lang button.active{background:var(--gold);color:#15211e}
+    .share{width:42px;height:42px;border:1px solid rgba(255,255,255,.13);background:rgba(0,0,0,.2);color:white;border-radius:50%;cursor:pointer;font-size:18px;-webkit-appearance:none;display:flex;align-items:center;justify-content:center}
+    .brand{position:relative;z-index:1;text-align:center;margin:20px auto 8px}
+    .seal{width:128px;height:128px;margin:auto;border-radius:50%;display:grid;place-items:center;border:3px solid var(--gold);box-shadow:0 0 0 7px #122623,0 0 0 9px rgba(220,174,73,.65),var(--shadow);background:radial-gradient(circle,#e3b954 0 51%,#151f1d 52% 100%)}
+    .seal-inner{color:#101815;line-height:1}
+    .seal-title{font:700 29px/1 "Oswald",sans-serif;border:3px solid #111;padding:4px 7px}
+    .seal-year{font:700 11px "Oswald";margin-top:7px}.palm{font-size:28px;margin-top:3px}
+    .brand h1{font-size:22px;margin:15px 0 2px;color:#fff}.brand p{margin:0;color:var(--gold2);font-size:12px;letter-spacing:.08em}
+    .tagline{margin:14px auto 0;color:#d4ddd9;font-size:13px;max-width:360px}
+    .toolbar{position:-webkit-sticky;position:sticky;top:0;z-index:10;padding:12px 16px 8px;background:rgba(7,27,25,0.96);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+    .search{display:flex;align-items:center;gap:10px;background:#f8f2e7;color:#17211e;padding:0 15px;border-radius:15px}
+    .search span{opacity:.58}
+    .search input{border:0;outline:0;background:transparent;width:100%;height:46px;color:#17211e;-webkit-appearance:none}
+    .categories{display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;padding:10px 0 3px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .categories::-webkit-scrollbar{display:none}
+    .chip{flex:none;border:1px solid rgba(255,255,255,.12);background:#122b27;color:#c8d3cf;padding:8px 13px;border-radius:99px;font-size:12px;white-space:nowrap;cursor:pointer;-webkit-appearance:none}
+    .chip.active{background:var(--gold);border-color:var(--gold);color:#13201d;font-weight:800}
+    main{padding:6px 16px 34px}.count{font-size:12px;color:#91a39d;margin:12px 4px}
+    .section{scroll-margin-top:130px;margin:18px 0 28px}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;margin:0 3px 11px}
+    .section-title{margin:0;font-size:20px;color:#fff}
+    .section-title small{display:block;color:var(--gold);font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-top:2px}
+    .section-number{font:600 36px/1 "Oswald";color:rgba(220,174,73,.14)}
+    .items{display:grid;gap:9px}
+    .item{display:flex;align-items:center;gap:12px;padding:14px;background:linear-gradient(145deg,rgba(25,48,44,.96),rgba(16,36,33,.96));border:1px solid rgba(255,255,255,.06);border-radius:16px}
+    .item-main{min-width:0;flex:1}
+    .item-ar{font-weight:700;font-size:14px;color:#fff;word-wrap:break-word}
+    .item-en{font-size:11px;color:#9fafa9;margin-top:3px;direction:ltr;text-align:right;word-wrap:break-word}
+    .price{flex:none;color:var(--gold2);font:700 14px "Cairo";direction:ltr;text-align:left}
+    .price small{font-size:8px;color:#7f918b;display:block;text-align:center;margin-top:-2px}
+    .dual-price{display:grid;grid-template-columns:auto auto;gap:7px}
+    .dual-price span{display:block;text-align:center}
+    .dual-price b{color:var(--gold2);font-size:13px}
+    .dual-price small{display:block;color:#7f918b;font-size:8px}
+    .empty{text-align:center;padding:48px 20px;color:#99aaa4}
+    footer{text-align:center;padding:30px 22px 38px;border-top:1px solid var(--line);background:#071815}
+    .contact{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:14px 0}
+    .contact a{color:#ead899;text-decoration:none;border:1px solid rgba(220,174,73,.25);padding:8px 12px;border-radius:99px;font-size:12px;-webkit-appearance:none}
+    .footer-brand{font:700 20px "Oswald";color:var(--gold)}.footer-note{font-size:11px;color:#778983;margin-top:15px}
+    .toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:#f4d98c;color:#13201d;padding:10px 16px;border-radius:12px;font-weight:700;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    html[dir="ltr"] .item-en{text-align:left}html[dir="ltr"] .price{text-align:right}
+    @media(min-width:620px){.items{grid-template-columns:1fr 1fr}.brand h1{font-size:25px}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header class="hero">
+    <div class="topbar">
+      <div class="lang"><button data-lang="ar" class="active">عربي</button><button data-lang="en">English</button></div>
+      <button class="share" id="share">↗</button>
+    </div>
+    <div class="brand">
+      <div class="seal"><div class="seal-inner"><div class="seal-title">TREND</div><div class="seal-year">EST. 2022</div><div class="palm">♠</div></div></div>
+      <h1 data-ar="مطعم ومقهى ترند" data-en="Trend Restaurant & Cafe">مطعم ومقهى ترند</h1>
+      <p>TO BE TREND · BE IN TREND</p>
+      <div class="tagline" data-ar="اختار طلبك بسهولة واستمتع بتجربة ترند" data-en="Browse the menu and enjoy the Trend experience">اختار طلبك بسهولة واستمتع بتجربة ترند</div>
+    </div>
+  </header>
+  <div class="toolbar">
+    <div class="search"><span>⌕</span><input id="search" type="search" placeholder="ابحث في القائمة..." autocomplete="off"></div>
+    <div class="categories" id="categories"></div>
+  </div>
+  <main><div class="count" id="count"></div><div id="menu"></div></main>
+  <footer>
+    <div class="footer-brand">TREND</div>
+    <div data-ar="مطعم ومقهى ترند · البصرة" data-en="Trend Restaurant & Cafe · Basra">مطعم ومقهى ترند · البصرة</div>
+    <div class="contact"><a href="tel:07703013015">0770 301 3015</a><a href="tel:07803013015">0780 301 3015</a><a href="https://instagram.com/trend_basra" target="_blank">@trend_basra</a></div>
+    <div class="footer-note" data-ar="الأسعار بالدينار العراقي" data-en="Prices are in Iraqi dinars">الأسعار بالدينار العراقي</div>
+  </footer>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+// تسجيل مبسط ومباشر ومتوافق 100% مع مسارات السفاري الفرعية بدون تعقيد النطاق
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js')
+      .then(reg => console.log('SW Registered!', reg.scope))
+      .catch(err => console.log('SW Registration Failed!', err));
+  });
+}
+
+const menuData = [
+ {id:'salads',ar:'سلطات',en:'Salads',items:[['سلطة سيزر','Caesar Salad',7000],['سلطة فتوش','Fattoush Salad',5000],['سلطة تبولة','Tabbouleh',5000],['سلطة شرقية','Oriental Salad',5000]]},
+ {id:'appetizers',ar:'مقبلات',en:'Appetizers',items:[['حمص بالطحينية','Hummus with Tahini',5000],['متبل باذنجان','Eggplant Moutabal',4000],['بابا غنوج','Baba Ghanoush',4000],['باذنجانية','Eggplant Mezze',4000],['جاجيك','Cacik Yogurt Dip',4000],['تفاحية','Tuffahiya Dip',4000],['ورق عنب (يلنجي)','Stuffed Vine Leaves (Yalanji)',6000],['طبق مقبلات وسط','Medium Mezze Platter',5000],['طبق مقبلات كبير','Large Mezze Platter',7500],['كبدة بدبس الرمان','Liver with Pomegranate Molasses',6000],['كبدة مقلية','Fried Liver',6000],['بورك جبن','Cheese Börek',5000],['بطاطا حرة','Spicy Potatoes',5000],['شوربة اليوم','Soup of the Day',4000]]},
+ {id:'eastern',ar:'أطباق شرقية',en:'Eastern Dishes',items:[['قوزي عراقي','Iraqi Quzi',25000],['دجاج على الرز (نصف)','Chicken with Rice (Half)',16000],['دجاج على الرز (كاملة)','Chicken with Rice (Whole)',25000],['برياني لحم','Lamb Biryani',22000],['برياني دجاج','Chicken Biryani',16000],['مطبق روبيان','Shrimp Mutabbaq',28000],['زبيدي على الرز','Zubaidi Fish with Rice',30000],['فخارة لحم بالخضار','Clay Pot Lamb with Vegetables',25000],['فخارة دجاج بالخضار','Clay Pot Chicken with Vegetables',20000],['تمن ومرق','Rice and Stew',7000]]},
+ {id:'grills',ar:'مشويات',en:'Grills',items:[['كباب لحم','Lamb Kebab',{half:15000,full:20000}],['كباب دجاج','Chicken Kebab',{half:9000,full:12000}],['تكة لحم','Lamb Tikka',{half:15000,full:20000}],['تكة دجاج','Chicken Tikka',{half:9000,full:12000}],['أجنحة','Chicken Wings',12000],['نفر مشكل مشاوي','Mixed Grill for One',20000],['صينية مشكل مشاوي','Mixed Grill Platter',50000],['مسحب دجاج (نصف)','Boneless Chicken (Half)',16000],['مسحب دجاج (كاملة)','Boneless Chicken (Whole)',25000]]},
+ {id:'western',ar:'أطباق غربية',en:'Western Dishes',items:[['سكالوب دجاج','Chicken Escalope',14000],['سكالوب دجاج بالجبن','Cheese Chicken Escalope',16000],['روبيان مقرمش بانيه','Crispy Breaded Shrimp',24000],['طبق فاهيتا دجاج','Chicken Fajita Platter',14000],['فوتشيني','Fettuccine',11000],['باستا بولانيز','Pasta Bolognese',11000],['ستيك لحم مشوي','Grilled Beef Steak',20000],['ستيك لحم بالفطر','Beef Steak with Mushroom Sauce',23000],['ستيك صدر دجاج','Chicken Breast Steak',14000],['ستيك دجاج بالفطر','Chicken Steak with Mushroom Sauce',17000]]},
+ {id:'pizza',ar:'بيتزا وكالزوني',en:'Pizza & Calzone',items:[['بيتزا لحم','Beef Pizza',{half:11000,full:14000}],['بيتزا دجاج','Chicken Pizza',{half:10000,full:13000}],['بيتزا لحم ودجاج','Beef & Chicken Pizza',{half:11000,full:14000}],['بيتزا بيبروني','Pepperoni Pizza',{half:11000,full:14000}],['بيتزا خضار','Vegetable Pizza',{half:9000,full:12000}],['بيتزا مارغريتا','Margherita Pizza',{half:8000,full:10000}],['كالزوني لحم','Beef Calzone',12000],['كالزوني دجاج','Chicken Calzone',11000],['صاج إيطالي لحم','Italian Saj with Beef',12000],['صاج إيطالي دجاج','Italian Saj with Chicken',11000]]},
+ {id:'snacks',ar:'سناكات',en:'Snacks',items:[['برغر لحم','Beef Burger',7000],['برغر لحم بالجبن','Cheeseburger',8000],['برغر لحم دبل','Double Beef Burger',10000],['برغر دجاج','Chicken Burger',6000],['برغر دجاج بالجبن','Chicken Cheeseburger',7000],['برغر دجاج دبل','Double Chicken Burger',9000],['صاج لحم','Beef Saj',7000],['صاج دجاج','Chicken Saj',6000],['صاج كرسبي','Crispy Chicken Saj',6000],['كرسبي 3 قطع','3-Piece Crispy Chicken',7000],['كرسبي 5 قطع','5-Piece Crispy Chicken',10000],['كرسبي 8 قطع','8-Piece Crispy Chicken',15000],['ريزو','Rizo Rice',8000],['ريزو سبايسي','Spicy Rizo Rice',8000],['سندويج زنجر','Zinger Sandwich',6000],['سندويج فاهيتا','Fajita Sandwich',7000],['فنكر','French Fries',3000],['فنكر بالجبن','Cheese Fries',5000]]},
+ {id:'cold',ar:'مشروبات باردة',en:'Cold Drinks',items:[['عصير كوكتيل فواكه','Fruit Cocktail Juice',6000],['عصير برتقال','Orange Juice',5000],['عصير برتقال ليمون','Orange & Lemon Juice',5000],['عصير موز بالحليب','Banana Milk Juice',5000],['عصير موز وفراولة','Banana & Strawberry Juice',5000],['عصير فراولة','Strawberry Juice',5000],['عصير ليمون','Lemon Juice',5000],['عصير ليمون ونعناع','Lemon & Mint Juice',5000],['عصير أناناس','Pineapple Juice',5000],['عصير بطيخ','Watermelon Juice',5000],['ميلك شيك شوكولاتة','Chocolate Milkshake',6000],['ميلك شيك أوريو','Oreo Milkshake',6000],['ميلك شيك لوتس','Lotus Milkshake',6000],['ميلك شيك كندر','Kinder Milkshake',6000],['ميلك شيك بستاشيو','Pistachio Milkshake',6000],['سموذي أناناس','Pineapple Smoothie',5000],['سموذي فراولة','Strawberry Smoothie',5000],['موهيتو ليمون ونعناع','Lemon & Mint Mojito',5000],['موهيتو بلو','Blue Mojito',5000],['موهيتو أناناس','Pineapple Mojito',5000],['موهيتو فراولة','Strawberry Mojito',5000],['ريدبول مكسيكي','Mexican Red Bull',6000],['ريدبول ليمون','Lemon Red Bull',6000],['ريدبول ليمون ونعناع','Lemon & Mint Red Bull',6000],['ريدبول فراولة','Strawberry Red Bull',6000],['ريدبول أناناس','Pineapple Red Bull',6000],['آيس كافيه','Iced Coffee',4000],['لبن','Laban',1000],['مشروب غازي','Soft Drink',1000],['مشروب غازي مكينة','Fountain Soft Drink',1500]]},
+ {id:'hot',ar:'مشروبات ساخنة',en:'Hot Drinks',items:[['قهوة إسبريسو سنكل','Single Espresso',3000],['قهوة إسبريسو دبل','Double Espresso',4000],['قهوة عربية','Arabic Coffee',3000],['قهوة تركية فريش','Fresh Turkish Coffee',3000],['قهوة تركية سادة','Plain Turkish Coffee',3000],['قهوة تركية وسط','Medium Turkish Coffee',3000],['قهوة تركية بالهيل','Turkish Coffee with Cardamom',3000],['قهوة عثمانية','Ottoman Coffee',3000],['قهوة عثمانية بالبندق','Ottoman Hazelnut Coffee',3000],['قهوة جكليتية','Chocolate Coffee',3000],['قهوة بالنوتيلا','Nutella Coffee',3500],['كابتشينو','Cappuccino',4000],['نسكافيه','Nescafé',4000],['أمريكانو','Americano',4000],['هوت جوكليت','Hot Chocolate',4000],['لاتيه قهوة','Coffee Latte',4000],['لاتيه شوكولاتة','Chocolate Latte',4000],['شاي عراقي','Iraqi Tea',1000],['شاي ليمون','Lemon Tea',2000],['شاي كرك','Karak Tea',2000]]},
+ {id:'dessert',ar:'حلويات وفواكه',en:'Desserts & Fruit',items:[['كريب شوكولاتة','Chocolate Crêpe',5000],['كريب نوتيلا','Nutella Crêpe',5000],['كريب فواكه','Fruit Crêpe',7000],['كريب لوتس','Lotus Crêpe',6500],['كريب أوريو','Oreo Crêpe',6000],['كريب كندر','Kinder Crêpe',6000],['كريب بستاشيو','Pistachio Crêpe',6000],['كريب مكسرات','Mixed Nuts Crêpe',7000],['وافل شوكولاتة','Chocolate Waffle',5000],['وافل نوتيلا','Nutella Waffle',5000],['وافل فواكه','Fruit Waffle',7000],['وافل لوتس','Lotus Waffle',6500],['وافل أوريو','Oreo Waffle',6000],['وافل كندر','Kinder Waffle',6000],['وافل بستاشيو','Pistachio Waffle',6000],['وافل مكسرات','Mixed Nuts Waffle',7000],['بانكيك شوكولاتة','Chocolate Pancakes',5000],['بانكيك نوتيلا','Nutella Pancakes',5000],['بانكيك فواكه','Fruit Pancakes',7000],['بانكيك لوتس','Lotus Pancakes',6500],['بانكيك أوريو','Oreo Pancakes',6000],['بانكيك كندر','Kinder Pancakes',6000],['بانكيك بستاشيو','Pistachio Pancakes',6000],['بانكيك مكسرات','Mixed Nuts Pancakes',7000],['كيك بالحليب','Milk Cake',5000],['كيك براونيز','Brownie Cake',5000],['قطعة كيك','Slice of Cake',5000],['كنافة','Kunafa',5000],['طبق فواكه وسط','Medium Fruit Platter',12000],['طبق فواكه كبير','Large Fruit Platter',16000],['طبق فواكه بالشوكولاتة','Chocolate Fruit Platter',15000]]},
+ {id:'hookah',ar:'أراكيل',en:'Hookah',items:[['علج نعناع','Gum & Mint',8000],['ليمون نعناع','Lemon & Mint',8000],['نعناع','Mint',8000],['تفاحتين','Double Apple',8000],['إنكليزي','English Blend',8000],['معجنات','Pastry Blend',8000],['حمضيات','Citrus',8000],['عنب بيروتي','Beirut Grape',8000],['علكة بوبي','Bubble Gum',8000],['VIP','VIP',8000],['ميدنايت','Midnight',8000],['هيل ويل','Hill Will',8000],['شمام','Melon',8000],['ليالي إسطنبول','Istanbul Nights',8000],['هافانا','Havana',8000],['فواكه','Fruit Mix',8000],['باونتي','Bounty',10000],['ترند','Trend Special',10000],['أناناس طبيعي','Natural Pineapple',18000],['تبديل حجر','Bowl Replacement',4000]]}
+];
+
+let lang='ar', active='all', query='';
+const fmt=n=>Number(n).toLocaleString('en-US');
+const labels={ar:{all:'الكل',search:'ابحث في القائمة...',items:'صنف',no:'لا توجد نتائج',try:'جرّب كلمة بحث أخرى',iqd:'د.ع',half:'وسط',full:'كبير',shared:'تم نسخ رابط القائمة'},en:{all:'All',search:'Search the menu...',items:'items',no:'No results found',try:'Try another search term',iqd:'IQD',half:'Medium',full:'Large',shared:'Menu link copied'}};
+
+function renderCategories(){
+  const nav=document.getElementById('categories');
+  if(!nav) return;
+  nav.innerHTML=`<button class="chip ${active==='all'?'active':''}" data-id="all">${labels[lang].all}</button>`+menuData.map(s=>`<button class="chip ${active===s.id?'active':''}" data-id="${s.id}">${s[lang]}</button>`).join('');
+  nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{active=b.dataset.id;render();if(active!=='all')setTimeout(()=>document.getElementById(active)?.scrollIntoView({behavior:'smooth'}),50)});
+}
+
+function match(item,s){
+  const q=query.trim().toLowerCase();
+  return !q||item[0].toLowerCase().includes(q)||item[1].toLowerCase().includes(q)||s.ar.includes(q)||s.en.toLowerCase().includes(q);
+}
+
+function priceHTML(p){
+  if(p && typeof p==='object') return `<div class="dual-price"><span><b>${fmt(p.half)}</b><small>${labels[lang].half}</small></span><span><b>${fmt(p.full)}</b><small>${labels[lang].full}</small></span></div>`;
+  return `<div class="price">${fmt(p)}<small>${labels[lang].iqd}</small></div>`;
+}
+
+function render(){
+  renderCategories();
+  let total=0;
+  const sections=menuData.filter(s=>active==='all'||s.id===active).map((s,i)=>{
+    const items=s.items.filter(x=>match(x,s));
+    total+=items.length;
+    if(!items.length)return '';
+    return `<section class="section" id="${s.id}"><div class="section-head"><h2 class="section-title">${s[lang]}<small>${s[lang==='ar'?'en':'ar']}</small></h2><span class="section-number">${String(i+1).padStart(2,'0')}</span></div><div class="items">${items.map(x=>`<article class="item"><div class="item-main"><div class="item-ar">${x[lang==='ar'?0:1]}</div><div class="item-en">${x[lang==='ar'?1:0]}</div></div>${priceHTML(x[2])}</article>`).join('')}</div></section>`;
+  }).join('');
+  document.getElementById('menu').innerHTML=sections||`<div class="empty"><strong>${labels[lang].no}</strong>${labels[lang].try}</div>`;
+  document.getElementById('count').textContent=`${total} ${labels[lang].items}`;
+}
+
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l;
+  document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));
+  document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[l]);
+  document.getElementById('search').placeholder=labels[l].search;
+  render();
+}
+
+function toast(m){
+  const t=document.getElementById('toast');
+  if(!t)return;
+  t.textContent=m;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2500);
+}
+
+window.onload = function() {
+  const searchInput = document.getElementById('search');
+  if(searchInput) {
+    searchInput.oninput = e => { query = e.target.value; render(); };
+  }
+  
+  const shareBtn = document.getElementById('share');
+  if(shareBtn) {
+    shareBtn.onclick = async () => {
+      try {
+        if(navigator.share) await navigator.share({title:document.title, url:window.location.href});
+        else { await navigator.clipboard.writeText(window.location.href); toast(labels[lang].shared); }
+      } catch(e){}
+    };
+  }
+
+  document.querySelectorAll('.lang button').forEach(b => b.onclick = () => setLang(b.dataset.lang));
+
+  setLang('ar');
+};
+</script>
+</body>
+</html>
